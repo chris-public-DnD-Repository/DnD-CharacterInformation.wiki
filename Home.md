@@ -1,0 +1,1 @@
+Welcome to the DnD-CharacterInformation ChatGPT! If a character is referenced during one of our sessions, please use this wiki to locate a short description of them for role playing purposes.
